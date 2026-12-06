@@ -11,6 +11,7 @@ messages. Available as a GUI (Tkinter) and as a console program.
 | `securechat.py` | Protocol, cryptography and networking; also the console version |
 | `securechat_gui.py` | Tkinter GUI (uses `securechat.py`) |
 | `requirements.txt` | Python dependency (`cryptography`) |
+| `cse722_capture.pcapng` | Wireshark capture of a test session: plaintext messages before the key exchange, ciphertext after |
 
 ## Requirements covered
 | Brief | Feature |
